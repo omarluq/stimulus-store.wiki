@@ -1,6 +1,4 @@
-Certainly! Here are some notes to add to your "Next Steps" wiki page regarding adding the createStore hook to your library:
-
-Next Steps: Adding the createStore Hook
+# Adding the createStore Hook
 Purpose: The createStore hook is a valuable addition to our library that allows users to create and manage custom stores easily. It enhances the flexibility of our library by enabling users to create multiple stores for different data.
 
 Design: Begin by defining the API and functionality of the createStore hook. Consider the parameters it should accept and the methods it should provide, such as set, subscribe, and unsubscribe.
